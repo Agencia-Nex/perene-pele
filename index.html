@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perene | Clínica de pele e estética avançada</title>
+<meta name="description" content="Clínica de pele e estética para quem quer se cuidar e continuar com o próprio rosto. Escolha sua década, sua prioridade e agende uma avaliação pelo WhatsApp.">
+<meta name="theme-color" content="#2A1214">
+<link rel="canonical" href="https://agencia-nex.github.io/perene-pele/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Perene. A pele guarda o tempo. A gente cuida do ritmo.">
+<meta property="og:description" content="Cuidado de pele para continuar com o próprio rosto, em qualquer década.">
+<meta property="og:url" content="https://agencia-nex.github.io/perene-pele/">
+<meta property="og:image" content="https://agencia-nex.github.io/perene-pele/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232A1214'/%3E%3Cpath d='M7 9v12M13 6v12M19 12v14M25 8v12' stroke='%23C5CC8E' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="img/hero-sardas.webp" media="(min-width:861px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-sardas-m.webp" media="(max-width:860px)" fetchpriority="high">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--vinho:#2A1214;--argila:#B5654A;--rosa:#E9C4B1;--marfim:#F7EEE6;--oliva:#C5CC8E;--g:clamp(20px,4.6vw,76px);--ease:cubic-bezier(.65,.02,.18,1);
+--traco:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='6'%3E%3Cpath d='M0 3h720' stroke='%23F7EEE6' stroke-opacity='.5'/%3E%3Cpath d='M12 3h58M98 3h16M142 3h92M262 3h30M352 3h74M446 3h14M500 3h110M640 3h34' stroke='%23F7EEE6' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.55 'Instrument Sans',system-ui,sans-serif;color:var(--vinho);background:var(--marfim);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;letter-spacing:-.018em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,92px)}
+:focus-visible{outline:3px solid var(--oliva);outline-offset:4px;border-radius:6px}
+.claro :focus-visible{outline-color:var(--vinho)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pula{position:fixed;left:16px;top:-80px;z-index:99;background:var(--oliva);color:var(--vinho);padding:12px 18px;border-radius:8px}
+.pula:focus{top:12px}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:58px;padding:0 30px;border-radius:99px;background:var(--oliva);color:var(--vinho);font-weight:600;text-decoration:none;position:relative;transition:transform .3s var(--ease)}
+.bt i{display:inline-flex;gap:4px;align-items:center;height:18px}
+.bt i b{width:3px;height:14px;border-radius:3px;background:currentColor;transition:transform .45s var(--ease)}
+.bt i b:nth-child(1){transform:translateY(-3px)}.bt i b:nth-child(2){transform:translateY(3px)}.bt i b:nth-child(3){transform:translateY(-1px)}
+.bt:hover i b,.bt:focus-visible i b{transform:none}
+.bt:active{transform:scale(.97)}
+
+/* fatias */
+.palco{container-type:size;overflow:hidden;position:relative}
+.palco>img,.palco picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 40%)}
+.palco.on>img,.palco.on>picture{display:none}
+.fa{position:absolute;top:0;bottom:0;left:calc(var(--l)*1cqw);width:calc(var(--w)*1cqw + 1px);overflow:hidden}
+.ca{position:absolute;inset:-8% 0;overflow:hidden;visibility:hidden;will-change:transform}
+.ca img{position:absolute;max-width:none;width:100cqw;height:100%;left:calc(var(--l)*-1cqw);top:0;object-fit:cover;object-position:var(--op,50% 40%)}
+
+/* topo */
+.topo{position:fixed;inset:0 0 auto;z-index:40;color:var(--marfim);display:flex;align-items:center;justify-content:space-between;padding:18px var(--g);transition:transform .45s var(--ease)}
+.topo::before{content:"";position:absolute;inset:0;background:var(--vinho);opacity:0;transition:opacity .3s;z-index:-1}
+.topo.cheio::before{opacity:1}.topo.some{transform:translateY(-102%)}.topo:focus-within{transform:none}
+.marca{font:400 34px/1 Gloock,serif;letter-spacing:-.03em;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.marca span{display:inline-block;transition:transform .5s var(--ease)}
+.marca span:nth-child(2){transform:translateY(.13em)}.marca span:nth-child(3){transform:translateY(-.05em)}
+.marca:hover span{transform:none}
+.nav{display:flex;align-items:center;gap:32px}
+.nav a:not(.bt){text-decoration:none;font-weight:500;font-size:16px;padding:10px 0;background:linear-gradient(currentColor,currentColor) 0 80%/0 1.5px no-repeat;transition:background-size .35s}
+.nav a:not(.bt):hover{background-size:100% 1.5px}
+.nav .bt{min-height:46px;padding:0 22px;font-size:16px}
+.abre{display:none}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:640px;max-height:1200px;background:var(--vinho);color:var(--marfim);overflow:hidden}
+.hero .palco{position:absolute;inset:0;--op:34% 35%}
+.veu{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(42,18,20,.93) 0,rgba(42,18,20,.84) 30%,rgba(42,18,20,.42) 47%,rgba(42,18,20,0) 62%),linear-gradient(180deg,rgba(42,18,20,.78),rgba(42,18,20,0) 17%),linear-gradient(0deg,rgba(42,18,20,.82),rgba(42,18,20,.35) 24%,rgba(42,18,20,0) 42%)}
+.hero h1{position:absolute;left:var(--g);bottom:calc(29% + 54px);font-size:clamp(52px,min(6.7vw,12.4svh),124px);line-height:.98}
+.hero h1 span{display:block}
+.hero .fa:nth-of-type(2n)::after{content:"";position:absolute;inset:0;background:rgba(42,18,20,.1)}
+.linha{position:absolute;left:0;right:0;bottom:29%;height:6px}
+.linha::before{content:"";position:absolute;inset:0 -720px 0 0;background:var(--traco) 0 0/720px 6px repeat-x;animation:anda 36s linear infinite;animation-play-state:paused}
+.toca .linha::before{animation-play-state:running}
+@keyframes anda{to{transform:translateX(-720px)}}
+.et{position:absolute;top:50%;left:var(--x);translate:0 -50%;min-height:44px;padding:0 20px 0 16px;border-radius:99px;background:var(--vinho);color:var(--marfim);display:flex;align-items:center;gap:10px;font-weight:500;font-size:16px;transition:background-color .35s,color .35s}
+.et::before{content:"";width:9px;height:9px;border-radius:9px;background:var(--argila);transition:transform .4s var(--ease),background-color .3s}
+.et[aria-pressed=true]{background:var(--oliva);color:var(--vinho)}
+.et[aria-pressed=true]::before{background:var(--vinho);transform:scale(1.25)}
+.et:hover::before{transform:scale(1.5)}
+.hero .pe{position:absolute;left:var(--g);right:var(--g);top:calc(71% + 42px);display:flex;align-items:center;gap:36px}
+.hero .pe p{max-width:25em;font-size:18px}
+.hero .fim{position:absolute;left:var(--g);right:var(--g);bottom:14px;display:flex;justify-content:space-between;align-items:center;min-height:44px}
+#concept{display:flex;align-items:center;font-size:13px;gap:2px}#concept[hidden]{display:none}
+#concept button,.pausa{width:44px;height:44px;display:grid;place-items:center;padding:0}
+#concept svg{width:11px}
+.pausa{margin-left:auto;border-radius:50%;background:var(--vinho)}
+.pausa svg{width:14px;fill:currentColor}
+.pausa .p1,.toca .pausa .p2{display:none}.toca .pausa .p1{display:block}
+html:not(.js) .pausa{display:none}
+
+/* reconhecimento */
+.rg{padding:clamp(88px,11vw,170px) var(--g) clamp(80px,9vw,140px);display:grid;grid-template-columns:1fr 1.12fr;gap:clamp(36px,4.5vw,90px);align-items:center}
+.rg h2{font-size:clamp(44px,5.9vw,100px)}
+.rg p{margin-top:30px;max-width:30em;font-size:clamp(17px,1.4vw,20px)}
+.tira{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1vw,16px)}
+.tira figure{background:#fff;padding:clamp(6px,.7vw,11px);box-shadow:0 18px 40px -22px rgba(42,18,20,.55)}
+.tira .palco{aspect-ratio:3/4;background:var(--rosa);--op:53% 50%}
+.tira figure:nth-child(2){transform:translateY(9%)}.tira figure:nth-child(3){transform:translateY(-5%)}
+
+/* decadas */
+.dec{position:relative;min-height:max(100svh,760px);color:var(--marfim);background:#5B2A1C;overflow:hidden;display:grid;grid-template-columns:minmax(0,47fr) minmax(0,53fr);grid-template-rows:1fr auto}
+.cor{position:absolute;inset:0;opacity:0}
+.dec .txt,.dec .tempo{position:relative}
+.dec .txt{padding:clamp(38px,6.5svh,84px) clamp(24px,3vw,56px) 20px var(--g);display:flex;flex-direction:column;justify-content:center}
+.dec h2{font:500 18px/1.4 'Instrument Sans',sans-serif;letter-spacing:0}
+.num{display:flex;font:400 clamp(130px,min(16.5vw,31svh),300px)/.86 Gloock,serif;letter-spacing:-.045em;margin:10px 0 14px -.04em;height:.86em}
+.rolo{overflow:hidden;height:.86em;width:.6em;text-align:center}
+.rolo span{display:block;will-change:transform}.rolo b{display:block;height:.86em;font-weight:400}
+.num em{font-style:normal;color:var(--oliva)}
+.pain{display:grid}
+.pain>div{grid-area:1/1;visibility:hidden}
+.pain>div.at{visibility:visible}
+.pain h3{font-size:clamp(28px,2.7vw,44px);line-height:1.08;max-width:13em}
+.pain ul{list-style:none;padding:0;margin-top:14px;display:flex;flex-wrap:wrap;gap:2px 22px;font-size:16px}
+.pain li{display:flex;align-items:center;gap:9px}.pain li::before{content:"";width:14px;height:3px;border-radius:3px;background:var(--oliva)}
+.pri{border:0;padding:0;margin-top:clamp(16px,3svh,30px);min-width:0}
+.pri legend{font-size:16px;margin-bottom:10px;padding:0}
+.pri div{display:flex;flex-wrap:wrap;gap:8px}
+.pri label{position:relative;cursor:pointer}
+.pri input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pri span{display:flex;align-items:center;min-height:46px;padding:0 20px;border-radius:99px;border:1.5px solid rgba(247,238,230,.6);font-weight:500;transition:background-color .25s,color .25s}
+.pri label:hover span{border-color:var(--marfim)}
+.pri input:checked+span{background:var(--marfim);color:var(--vinho);border-color:var(--marfim)}
+.pri input:focus-visible+span{outline:3px solid var(--oliva);outline-offset:3px}
+.vai{display:flex;align-items:center;gap:24px;margin-top:20px}
+.vai .bt{flex:none}.vai p{font-size:15px;line-height:1.4;max-width:20em}
+.dec .palco{min-height:0;cursor:grab;touch-action:pan-y;user-select:none;--op:50% 40%}
+.dec .palco img{pointer-events:none}
+.arr .palco,.arr .reg{cursor:grabbing}
+.tempo{grid-column:1/-1;padding:0 var(--g) 18px;background:rgba(28,10,12,.34)}
+.reg{position:relative;height:102px;cursor:grab;touch-action:pan-y;user-select:none;margin:0 34px}
+.reg::before{content:"";position:absolute;left:calc(-1*var(--g) - 34px);right:calc(-1*var(--g) - 34px);top:36px;height:6px;background:var(--traco) 50% 0/720px 6px repeat-x}
+.reg input{position:absolute;inset:0;opacity:0;pointer-events:none;width:100%;margin:0}
+.reg ol{list-style:none;padding:0}
+.reg li{position:absolute;top:73px;left:calc(var(--n)*25%);translate:-50% 0;font-weight:500;font-size:16px;line-height:1.5}
+.reg li.at{color:var(--oliva)}
+.trilho{position:absolute;inset:0;pointer-events:none;will-change:transform}
+.pino{position:absolute;left:-39px;top:11px;width:78px;height:56px;border-radius:99px;background:var(--oliva);display:flex;align-items:center;justify-content:center;gap:5px;transition:scale .3s var(--ease)}
+.pino b{width:3.5px;height:18px;border-radius:4px;background:var(--vinho);transition:transform .4s var(--ease)}
+.pino b:nth-child(1){transform:translateY(-4px)}.pino b:nth-child(2){transform:translateY(4px)}.pino b:nth-child(3){transform:translateY(-2px)}.pino b:nth-child(4){transform:translateY(3px)}
+.reg:hover .pino,.arr .pino{scale:1.08}.arr .pino b{transform:none}
+.reg input:focus-visible~.trilho .pino{outline:3px solid var(--marfim);outline-offset:4px}
+
+/* cuidados */
+.cui{padding:clamp(84px,9vw,140px) 0 0}
+.cab{padding:0 var(--g);display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:clamp(32px,4vw,60px)}
+.cab h2{max-width:10em}.cab p{max-width:21em;padding-bottom:8px}
+.leq{list-style:none;padding:0;position:relative;height:min(74svh,700px);min-height:480px;container-type:inline-size;overflow:hidden;color:var(--marfim);background:var(--vinho)}
+.leq li{position:absolute;inset:0;clip-path:inset(0 calc(100cqw - var(--r)*1cqw) 0 calc(var(--l)*1cqw));transition:clip-path .8s var(--ease);cursor:pointer}
+.leq img{position:absolute;top:0;left:0;width:56cqw;height:100%;max-width:none;object-fit:cover;object-position:50% 35%;transform:translateX(calc((var(--l) + var(--r))*.5cqw - 28cqw));transition:transform .8s var(--ease)}
+.leq li::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(42,18,20,.9),rgba(42,18,20,.1) 52%,rgba(42,18,20,.12))}
+.leq .lab{position:absolute;z-index:1;left:0;bottom:0;transform:translateX(calc(var(--l)*1cqw));transition:transform .8s var(--ease);padding:28px clamp(16px,2vw,32px);width:49cqw}
+.leq h3{font-size:clamp(23px,2.35vw,40px);line-height:1.05;max-width:13.4cqw}
+.leq h3 button{padding:8px 0;text-align:left;font:inherit;letter-spacing:inherit;min-height:44px}
+.leq p{margin-top:10px;min-height:3.2em;max-width:25em;font-size:18px;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.leq li.at p{opacity:1;visibility:visible;transition:opacity .4s .4s,visibility 0s .3s}
+html:not(.js) .leq li{--l:calc(var(--i)*25)!important;--r:calc(var(--i)*25 + 25)!important}
+html:not(.js) .leq p{opacity:1;visibility:visible;max-width:21cqw}
+
+/* visita */
+.vis{background:var(--rosa);padding:clamp(88px,10vw,160px) 0 clamp(84px,9vw,140px);--traco2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='6'%3E%3Cpath d='M0 3h720' stroke='%232A1214' stroke-opacity='.4'/%3E%3Cpath d='M12 3h58M98 3h16M142 3h92M262 3h30M352 3h74M446 3h14M500 3h110M640 3h34' stroke='%232A1214' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E")}
+.vis h2{max-width:11.5em;margin:0 var(--g)}
+.pas{list-style:none;padding:0 var(--g);position:relative;display:grid;grid-template-columns:1.1fr 1.35fr 1fr 1fr;margin-top:clamp(50px,6vw,96px)}
+.pas::before{content:"";position:absolute;left:0;right:0;top:20px;height:6px;background:var(--traco2) 0 0/720px 6px repeat-x;clip-path:inset(0 calc(100% - var(--p,1)*100%) 0 0)}
+.pas li{position:relative;padding-right:34px}
+.pas h3{display:inline-flex;align-items:center;height:46px;padding:0 20px;border-radius:99px;background:var(--vinho);color:var(--marfim);font:500 17px/1 'Instrument Sans',sans-serif;letter-spacing:0}
+.pas p{margin-top:20px;max-width:17em;font-size:18px}
+
+/* espaço */
+.esp{background:var(--vinho);color:var(--marfim)}
+.esp .palco{height:min(88svh,860px);--op:60% 60%}
+.esp .sob{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(36px,6vw,110px);padding:clamp(48px,6vw,90px) var(--g) clamp(80px,8vw,130px);align-items:start}
+.esp ul{list-style:none;padding:0;font-size:clamp(18px,1.5vw,21px);line-height:1.45}
+.esp li{padding-left:40px;position:relative}.esp li+li{margin-top:20px}
+.esp li::before{content:"";position:absolute;left:0;top:.6em;width:22px;height:5px;border-radius:5px;background:var(--oliva)}
+
+/* duvidas */
+.duv{padding:clamp(84px,9vw,140px) var(--g);display:grid;grid-template-columns:1fr 1.45fr;gap:clamp(32px,6vw,110px)}
+.duv h2{font-size:clamp(40px,5vw,76px)}
+details{border-bottom:1.5px solid rgba(42,18,20,.22)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;font:400 clamp(22px,2vw,30px)/1.15 Gloock,serif}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;display:flex;gap:5px}summary i b{width:4px;height:20px;border-radius:4px;background:var(--argila);transition:transform .4s var(--ease)}
+summary i b:nth-child(1){transform:translateY(-5px)}summary i b:nth-child(2){transform:translateY(5px)}
+summary:hover i b,details[open] i b{transform:none}
+details p{padding:0 60px 28px 0;max-width:38em}
+
+/* final */
+.fin{background:var(--vinho);color:var(--marfim);overflow:hidden}
+.fin .palco{height:clamp(290px,40vw,640px);--op:62% 76%}
+.fin .in{padding:clamp(44px,5vw,80px) var(--g) clamp(56px,6vw,96px);display:flex;justify-content:space-between;align-items:end;gap:40px}
+.fin h2{font-size:clamp(46px,6.3vw,116px)}.fin h2 span{display:block}
+.fin .bt{flex:none;min-height:68px;padding:0 36px;font-size:19px;margin-bottom:10px}
+footer{background:var(--vinho);color:var(--marfim);padding:24px var(--g) 30px;display:flex;justify-content:space-between;align-items:center;gap:24px;font-size:15px;border-top:1px solid rgba(247,238,230,.2)}
+footer p{max-width:44em}
+.zap{display:none}
+
+@media(max-width:1080px){.pri span{padding:0 13px}.dec .txt{padding-top:26px;padding-bottom:14px}.nav{gap:22px}.vai{flex-direction:column;align-items:flex-start;gap:14px}.vai p{max-width:none}.hero .pe{gap:24px}}
+@media(max-width:860px){
+.abre{display:grid;place-items:center;width:48px;height:48px;margin-right:-10px;z-index:2}
+.abre i{display:flex;gap:6px}.abre b{width:3.5px;height:22px;border-radius:4px;background:currentColor;transition:transform .4s var(--ease)}
+.abre b:nth-child(1){transform:translateY(-4px)}.abre b:nth-child(2){transform:translateY(4px)}.abre b:nth-child(3){transform:translateY(-1px)}
+.abre[aria-expanded=true] b{transform:none}
+.topo{padding:10px var(--g)}.marca{z-index:2}.topo.menu{transform:none}
+.js .nav{position:absolute;inset:0 0 auto;height:100dvh;background:var(--vinho);flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;padding:80px var(--g) 40px;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .5s var(--ease),visibility 0s .5s}
+.js .nav.ab{clip-path:inset(0);visibility:visible;transition:clip-path .5s var(--ease)}
+.js .nav a:not(.bt){font:400 42px/1.1 Gloock,serif}.js .nav .bt{margin-top:26px;min-height:58px;padding:0 30px}
+html:not(.js) .nav,html:not(.js) .abre{display:none}
+.rg{grid-template-columns:1fr;gap:52px}
+.tira{max-width:560px}
+.dec{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;min-height:0}
+.dec .palco{height:min(42svh,400px);order:1;--op:50% 34%}
+.dec .tempo{order:2;padding-bottom:0}.dec .txt{order:3;padding:24px var(--g) 46px}
+.reg{height:104px;margin:0 22px}.reg::before{left:calc(-1*var(--g) - 22px);right:calc(-1*var(--g) - 22px)}
+.dec h2{font-size:17px}
+.num{font-size:132px;margin:8px 0 12px -.04em}
+.pain h3{font-size:29px}.pain ul{flex-direction:column;gap:2px}
+.vai{align-items:stretch}.vai .bt{width:100%}
+.cab{display:block}.cab p{margin-top:18px}
+.leq{height:auto;min-height:0}
+.leq li{position:relative;inset:auto;clip-path:none;cursor:auto;height:248px}
+.leq li+li{margin-top:4px}.leq li::after{background:linear-gradient(0deg,rgba(42,18,20,.94) 22%,rgba(42,18,20,.6) 48%,rgba(42,18,20,0) 78%)}
+.leq img{width:100%;transform:none;object-position:50% 30%}.leq li:nth-child(3) img{object-position:50% 62%}
+.leq .lab{transform:none;width:100%;padding:18px var(--g) 20px}
+.leq h3{font-size:31px;max-width:none}
+.leq p,.leq li.at p,html:not(.js) .leq p{opacity:1;visibility:visible;min-height:0;margin-top:6px;font-size:16px;line-height:1.4;max-width:21em}
+.pas{grid-template-columns:1fr;gap:30px;margin-top:44px}
+.pas::before{top:0;bottom:0;left:calc(var(--g) + 20px);right:auto;width:4px;height:auto;background:repeating-linear-gradient(180deg,var(--vinho) 0 34px,transparent 34px 44px,var(--vinho) 44px 54px,transparent 54px 70px);clip-path:inset(0 0 calc(100% - var(--p,1)*100%) 0)}
+.pas li{padding:0 0 0 52px}.pas h3{margin-left:-52px}.pas p{margin-top:12px;max-width:21em;font-size:17px}
+.esp .palco{height:62svh;--op:73% 50%}
+.esp .sob,.duv{grid-template-columns:1fr}
+.fin .in{display:block}.fin .bt{margin-top:32px}
+footer{display:block}footer p{margin-top:8px}
+.zap{position:fixed;right:14px;bottom:14px;z-index:30;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--oliva);color:var(--vinho);box-shadow:0 0 0 2px var(--vinho);transition:transform .35s var(--ease),visibility .35s}
+.zap svg{width:27px}.js .zap.off{transform:translateY(90px);visibility:hidden}
+}
+@media(max-width:860px){
+.hero{min-height:620px;max-height:940px}
+.hero .palco{bottom:38%;--op:50% 42%}
+.veu{background:linear-gradient(180deg,rgba(42,18,20,.7),rgba(42,18,20,0) 14%),linear-gradient(0deg,var(--vinho) 38%,rgba(42,18,20,0) 56%)}
+.baixo{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column}
+.hero h1,.linha,.hero .pe,.hero .fim{position:relative;left:auto;right:auto;top:auto;bottom:auto}
+.linha{order:-1;margin-bottom:38px}
+.et{font-size:15px;padding:0 13px 0 11px;gap:7px;left:var(--m)}.et::before{width:7px;height:7px}
+.hero h1{padding:0 var(--g);font-size:clamp(40px,min(11.9vw,6.4svh),64px)}
+.hero .pe{flex-direction:column-reverse;align-items:stretch;gap:18px;padding:14px var(--g) 0}
+.hero .pe p{font-size:16px;line-height:1.45}
+.hero .fim{padding:0 var(--g);margin:4px 0 6px}
+#concept{font-size:12.5px}.pausa{margin-right:-12px}
+.pri div{display:grid;grid-template-columns:1fr 1fr}.pri span{justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.pausa{display:none}}
+</style>
+</head>
+<body>
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo" id="topo">
+ <a class="marca" href="#inicio" aria-label="Perene, início"><span>Per</span><span>e</span><span>ne</span></a>
+ <button class="abre" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i><b></b><b></b><b></b></i></button>
+ <nav class="nav" id="nav" aria-label="Principal">
+  <a href="#decadas">Sua década</a><a href="#cuidados">Cuidados</a><a href="#visita">Primeira visita</a><a href="#duvidas">Dúvidas</a>
+  <a class="bt" data-nex-label="menu" target="_blank" rel="noopener" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Perene%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.">Agendar avaliação<span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+ </nav>
+</header>
+<main id="conteudo">
+<section class="hero" id="inicio" aria-labelledby="h1">
+ <div class="palco" id="ph"><picture><source media="(max-width:860px)" srcset="img/hero-sardas-m.webp"><img src="img/hero-sardas.webp" width="1800" height="1125" alt="" fetchpriority="high"></picture></div>
+ <div class="veu"></div>
+ <div class="baixo">
+  <h1 id="h1"><span>A pele guarda </span><span>o tempo. A gente </span><span>cuida do ritmo.</span></h1>
+  <div class="linha" role="group" aria-label="O que passa pela pele">
+   <button class="et" style="--x:var(--g);--m:5%" aria-pressed="true">sol</button><button class="et" style="--x:30%;--m:25%" aria-pressed="false">sono</button><button class="et" style="--x:52%;--m:49%" aria-pressed="false">estresse</button><button class="et" style="--x:86%;--m:79%" aria-pressed="false">riso</button>
+  </div>
+  <div class="pe">
+   <a class="bt" data-nex-label="hero" target="_blank" rel="noopener" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Perene%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.">Agendar avaliação <i aria-hidden="true"><b></b><b></b><b></b></i><span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+   <p>Clínica de pele e estética avançada para quem quer se cuidar e continuar com o próprio rosto.</p>
+  </div>
+  <div class="fim">
+   <div id="concept"><span>Projeto conceitual · feito pela Nex</span><button aria-label="Fechar aviso de projeto conceitual"><svg viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M1 1l10 10M11 1L1 11"/></svg></button></div>
+   <button class="pausa" aria-label="Pausar animação"><svg viewBox="0 0 14 14" aria-hidden="true"><path class="p1" d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/><path class="p2" d="M3 1l10 6-10 6z"/></svg></button>
+  </div>
+ </div>
+</section>
+
+<section class="rg claro" id="rosto">
+ <div><h2>Cuidar da pele sem precisar trocar a foto do RG.</h2>
+ <p>Você quer ouvir “que cara boa”, e não “o que você fez?”. Por aqui, a conversa começa pelo que fica como está.</p></div>
+ <div class="tira" aria-hidden="true">
+  <figure><div class="palco al" data-src="img/decada-cachos.webp"><img src="img/decada-cachos.webp" width="1100" height="1000" alt="" loading="lazy"></div></figure>
+  <figure><div class="palco al" data-src="img/decada-sorriso.webp"><img src="img/decada-sorriso.webp" width="1100" height="1000" alt="" loading="lazy"></div></figure>
+  <figure><div class="palco al" data-src="img/decada-sardas.webp"><img src="img/decada-sardas.webp" width="1100" height="1000" alt="" loading="lazy"></div></figure>
+ </div>
+</section>
+
+<section class="dec" id="decadas" aria-labelledby="hd">
+ <div class="txt">
+  <h2 id="hd">Arraste o tempo até a sua década</h2>
+  <div class="num" aria-hidden="true"><div class="rolo"><span style="transform:translateY(-40%)"><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b></span></div>0<em>+</em></div>
+  <div class="pain">
+   <div><h3>Proteger agora dá menos trabalho depois.</h3><ul><li>Protetor e rotina</li><li>Limpeza de pele</li><li>Oleosidade e acne</li></ul></div>
+   <div><h3>A noite mal dormida começa a aparecer.</h3><ul><li>Viço e textura</li><li>Primeiras manchas</li><li>Área dos olhos</li></ul></div>
+   <div class="at"><h3>Nem toda linha precisa sumir.</h3><ul><li>Linhas de expressão</li><li>Estímulo de colágeno</li><li>Sol antigo</li></ul></div>
+   <div><h3>Os hormônios mudam. A rotina muda junto.</h3><ul><li>Pele seca ou sensível</li><li>Firmeza</li><li>Vermelhidão</li></ul></div>
+   <div><h3>As mãos viveram tudo o que o rosto viveu.</h3><ul><li>Mãos e colo</li><li>Marcas de sol</li><li>Pele fina</li></ul></div>
+  </div>
+  <fieldset class="pri"><legend>Por onde você quer começar?</legend><div>
+   <label><input type="radio" name="pri" value="textura" checked><span>Textura</span></label><label><input type="radio" name="pri" value="manchas"><span>Manchas</span></label><label><input type="radio" name="pri" value="firmeza"><span>Firmeza</span></label><label><input type="radio" name="pri" value="descanso"><span>Descanso</span></label></div></fieldset>
+  <div class="vai"><a class="bt" id="wd" data-nex-label="decadas" target="_blank" rel="noopener" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Perene%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.%20No%20meu%20site%2C%20o%20pedido%20do%20cliente%20chegaria%20assim%3A%20%E2%80%9COl%C3%A1%2C%20Perene%21%20Estou%20na%20faixa%20dos%2040%2B%20e%20quero%20come%C3%A7ar%20a%20conversa%20por%20textura.%20Podemos%20marcar%20uma%20avalia%C3%A7%C3%A3o%3F%E2%80%9D"><span id="wt">Agendar: 40+, textura</span> <i aria-hidden="true"><b></b><b></b><b></b></i><span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+  <p>São temas para a conversa. O cuidado só é definido em avaliação profissional.</p></div>
+ </div>
+ <div class="palco" id="pd"><img src="img/decada-sorriso.webp" width="1100" height="1000" alt="" loading="lazy"></div>
+ <div class="tempo"><div class="reg">
+  <input type="range" id="faixa" min="0" max="4" step="1" value="2" aria-label="Sua década" aria-valuetext="40 anos ou mais">
+  <ol aria-hidden="true"><li style="--n:0">20+</li><li style="--n:1">30+</li><li style="--n:2" class="at">40+</li><li style="--n:3">50+</li><li style="--n:4">60+</li></ol>
+  <div class="trilho" style="transform:translateX(50%)"><div class="pino"><b></b><b></b><b></b><b></b></div></div>
+ </div></div>
+</section>
+
+<section class="cui claro" id="cuidados">
+ <div class="cab"><h2>Quatro cuidados, uma dose de cada vez.</h2><p>O que entra no seu plano depende do exame da pele, do seu histórico e da época do ano.</p></div>
+ <ul class="leq">
+  <li class="at" style="--i:0;--l:0;--r:49"><img src="img/cuidado-mascara.webp" width="900" height="954" alt="Máscara de argila aplicada com pincel" loading="lazy"><div class="lab"><h3>Pele em dia</h3><p>Limpeza, hidratação e uma rotina para casa que cabe na sua pia.</p></div></li>
+  <li style="--i:1;--l:49;--r:66"><img src="img/cuidado-textura.webp" width="900" height="880" alt="Procedimento de textura feito com luvas" loading="lazy"><div class="lab"><h3>Textura e manchas</h3><p>Peelings, laser e ativos, escolhidos pelo seu tom de pele e pela estação.</p></div></li>
+  <li style="--i:2;--l:66;--r:83"><img src="img/cuidado-expressao.webp" width="900" height="955" alt="Rosto sorrindo, com linhas naturais ao redor dos olhos" loading="lazy"><div class="lab"><h3>Linhas de expressão</h3><p>Toxina botulínica e preenchimento, quando indicados, com revisão marcada.</p></div></li>
+  <li style="--i:3;--l:83;--r:100"><img src="img/cuidado-toque.webp" width="900" height="954" alt="Toque das mãos no rosto de uma pessoa deitada" loading="lazy"><div class="lab"><h3>Firmeza e toque</h3><p>Estímulo de colágeno e hidratação para rosto, colo e mãos.</p></div></li>
+ </ul>
+</section>
+
+<section class="vis claro" id="visita">
+ <h2>Na primeira visita, ninguém encosta uma agulha em você.</h2>
+ <ol class="pas">
+  <li><h3>Mensagem</h3><p>Você conta o que incomoda e escolhe um horário pelo WhatsApp.</p></li>
+  <li><h3>Conversa e exame</h3><p>A gente olha a pele com calma, com boa luz e sem maquiagem.</p></li>
+  <li><h3>Plano por escrito</h3><p>Etapas, riscos e valores. Você leva para casa e decide lá.</p></li>
+  <li><h3>Retorno</h3><p>Cada etapa é revista antes de pensar na próxima.</p></li>
+ </ol>
+</section>
+
+<section class="esp" id="espaco">
+ <div class="palco al" data-src="img/espaco-jardim.webp" data-f="11"><img src="img/espaco-jardim.webp" width="1600" height="992" alt="" loading="lazy"></div>
+ <div class="sob"><h2>Às vezes, o melhor cuidado é esperar.</h2>
+ <ul><li>Se não houver indicação, você ouve um não, com o motivo.</li><li>Você vê o produto, o lote e a validade antes de qualquer aplicação.</li><li>Começamos com pouco e revemos antes de acrescentar.</li></ul></div>
+</section>
+
+<section class="duv claro" id="duvidas">
+ <h2>O que quase todo mundo pergunta</h2>
+ <div>
+  <details open><summary>Vou ficar com cara de procedimento?<i aria-hidden="true"><b></b><b></b></i></summary><p>Esse receio entra na avaliação. Combinamos antes quais expressões você quer preservar e trabalhamos em etapas pequenas. Cada pele responde de um jeito, por isso existe a revisão.</p></details>
+  <details><summary>Dói?<i aria-hidden="true"><b></b><b></b></i></summary><p>Depende do procedimento e da sua sensibilidade. Você fica sabendo o que esperar, e quais são as opções de conforto, antes de decidir.</p></details>
+  <details><summary>Preciso parar a minha rotina?<i aria-hidden="true"><b></b><b></b></i></summary><p>Alguns cuidados permitem voltar ao trabalho no mesmo dia, outros pedem repouso ou distância do sol. Isso vem escrito no plano, para você encaixar na agenda.</p></details>
+  <details><summary>Homem também faz?<i aria-hidden="true"><b></b><b></b></i></summary><p>Faz. Barba, oleosidade e espessura da pele mudam a conduta, e o exame leva isso em conta.</p></details>
+ </div>
+</section>
+
+<section class="fin" id="agendar">
+ <div class="palco" id="pf" aria-hidden="true"><img src="img/hero-sorriso.webp" width="1800" height="1125" alt="" loading="lazy"></div>
+ <div class="in"><h2><span>Venha com o seu rosto. </span><span>Volte com ele.</span></h2>
+ <a class="bt" data-nex-label="final" target="_blank" rel="noopener" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Perene%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio.">Agendar avaliação <i aria-hidden="true"><b></b><b></b><b></b></i><span class="sr"> (abre o WhatsApp em nova aba)</span></a></div>
+</section>
+</main>
+<footer><a class="marca" href="#inicio" aria-label="Perene, voltar ao início"><span>Per</span><span>e</span><span>ne</span></a><p>Projeto conceitual criado pela Nex. Perene é uma marca fictícia. Fotos ilustrativas: as pessoas não são pacientes nem equipe.</p></footer>
+<a class="zap off" data-nex-label="flutuante" target="_blank" rel="noopener" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Perene%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.300-4.400A8.600 8.600 0 1 1 8 19.300z"/><path d="M9 8.200c-.6 3 3.200 7 6.600 6.700l.7-1.600-2-1.100-.9.9c-1-.4-1.900-1.300-2.300-2.300l.9-.9-1-2z" fill="currentColor" stroke="none"/></svg><span class="sr">Agendar avaliação (abre o WhatsApp em nova aba)</span></a>
+<script>
+(()=>{
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,mob=matchMedia('(max-width:860px)'),peq=matchMedia('(max-width:860px)');
+const lim=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sua=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+
+/* Fatias: cada coluna guarda uma pilha de retratos e desliza como um rolo */
+function fatiar(el,fontes,larg,lazy){
+ const tot=larg.reduce((a,b)=>a+b);let l=0;
+ const F=larg.map((w,i)=>{w=w/tot*100;const f=document.createElement('div');f.className='fa';f.setAttribute('aria-hidden','true');f.style.setProperty('--l',l);f.style.setProperty('--w',w);l+=w;
+  const c=fontes.map(s=>{const d=document.createElement('div'),m=new Image;d.className='ca';m.alt='';m.decoding='sync';m.draggable=false;if(lazy)m.dataset.s=s;else m.src=s;d.append(m);f.append(d);return d});
+  el.append(f);return{c,dir:i%2?1:-1}});
+ el.classList.add('on');
+ if(lazy){const io=new IntersectionObserver(([e])=>{if(e.isIntersecting){io.disconnect();$$('img[data-s]',el).forEach(m=>m.src=m.dataset.s)}},{rootMargin:'1200px 0px'});io.observe(el)}
+ return{F,n:F.length,
+  // a sai, b entra, t de 0 a 1; oa/ob são desvios em % da altura
+  por(i,a,b,t,oa=0,ob=0){const f=F[i];f.c.forEach((d,k)=>{let y=null;
+    if(a===b){if(k===a)y=oa+(ob-oa)*t}
+    else if(k===a&&t<1)y=oa+(ob-oa)*t-f.dir*t*100;else if(k===b&&t>0)y=oa+(ob-oa)*t+f.dir*(1-t)*100;
+    if(y===null)d.style.visibility='hidden';else{d.style.visibility='visible';d.style.transform='translate3d(0,'+y.toFixed(3)+'%,0)'}})}}}
+
+/* Hero: no estresse os retratos se desencontram, no riso se recompõem */
+const ph=$('#ph'),hero=$('.hero'),ets=$$('.et');let H,cena=0,anim=0,ult=performance.now(),auto=!calmo,vista=true;
+const LD=[13,6,9,15,5,8,10,6,11,7,10],LM=[13,21,11,19,14,22],desl=[4,-6,5,-4,6.5,-5.5,4,-6,5,-4,6];
+const alvo=(c,i)=>c===2?{k:[0,1,2,1,0,2,1,0,2,0,1][i],o:desl[i]}:{k:[0,1,0,2][c],o:0};
+function montaHero(){cancelAnimationFrame(anim);$$('.fa',ph).forEach(f=>f.remove());const s=mob.matches?'-m':'';
+ H=fatiar(ph,['sardas','cachos','sorriso'].map(n=>'img/hero-'+n+s+'.webp'),mob.matches?LM:LD);
+ for(let i=0;i<H.n;i++){const a=alvo(cena,i);H.por(i,a.k,a.k,1,a.o,a.o)}}
+function vai(n,intro){const de=cena;cena=n;ets.forEach((e,i)=>e.setAttribute('aria-pressed',i===n));cancelAnimationFrame(anim);
+ const t0=performance.now(),D=calmo?1:intro?1300:1250,S=calmo?0:65;
+ const q=t=>{let fim=true;for(let i=0;i<H.n;i++){const ord=intro?H.n-1-i:(i*7)%H.n,p=calmo?1:lim((t-t0-ord*S)/D),b=alvo(n,i);if(p<1)fim=false;
+   if(intro){const y=H.F[i].dir*Math.pow(1-p,4)*104;H.por(i,0,0,1,y,y)}
+   else{const a=alvo(de,i);H.por(i,a.k,b.k,sua(p),a.o,b.o)}}
+  if(!fim)anim=requestAnimationFrame(q)};q(t0);ult=t0}
+montaHero();mob.addEventListener('change',montaHero);
+if(!calmo){for(let i=0;i<H.n;i++){const y=H.F[i].dir*104;H.por(i,0,0,1,y,y)}
+ Promise.race([$('.ca img',ph).decode().catch(()=>{}),new Promise(r=>setTimeout(r,1800))]).then(()=>vai(0,true))}
+const toca=()=>{hero.classList.toggle('toca',auto);$('.pausa').setAttribute('aria-label',auto?'Pausar animação':'Retomar animação')};
+ets.forEach((e,i)=>e.onclick=()=>{auto=false;toca();if(i!==cena)vai(i)});
+$('.pausa').onclick=()=>{auto=!auto;ult=performance.now()-4000;toca()};
+new IntersectionObserver(([e])=>{vista=e.isIntersecting}).observe(hero);toca();
+setInterval(()=>{if(auto&&vista&&!document.hidden&&performance.now()-ult>4600)vai((cena+1)%4)},300);
+$('#concept button').onclick=()=>$('#concept').hidden=true;
+
+/* Fatias que se alinham com a rolagem */
+const AL=$$('.al').map(el=>{const g=!!el.dataset.f;return{el,A:fatiar(el,[el.dataset.src],g?[9,6,12,7,10,5,13,8,11,6,13]:[18,24,15,25,18],1)}});
+const pf=$('#pf'),PF=fatiar(pf,['img/hero-sardas.webp','img/hero-cachos.webp','img/hero-sorriso.webp'],[12,8,6,10,5,7,9,6,8,5,10,14],1),MIX=[1,0,2,1,0,2,1,0,2,1,0,1];
+const pas=$('.pas'),topo=$('#topo');let yA=0,pede=0;
+function rola(){pede=0;const y=scrollY,vh=innerHeight;
+ topo.classList.toggle('cheio',y>vh*.72);if(Math.abs(y-yA)>6){topo.classList.toggle('some',y>yA&&y>vh*.5);yA=y}
+ for(const o of AL){const r=o.el.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)continue;const p=calmo?1:lim((vh-r.top)/(vh*.5+r.height*.5)*1.3),q=1-sua(p);
+  for(let i=0;i<o.A.n;i++){const d=o.A.F[i].dir*(22+(i*13)%31)*q;o.A.por(i,0,0,1,d,d)}}
+ let r=pf.getBoundingClientRect();if(r.top<vh+200&&r.bottom>-200){const p=calmo?1:lim((vh-r.top-r.height*.5)/(vh*.42));for(let i=0;i<PF.n;i++)PF.por(i,MIX[i],2,sua(lim(p*1.7-((i*5)%12)/12*.7)),desl[i%11]*.5,0)}
+ r=pas.getBoundingClientRect();pas.style.setProperty('--p',calmo?1:lim((vh*.88-r.top)/(vh*.5+(peq.matches?r.height*.6:0))).toFixed(3))}
+const pedeR=()=>{pede||(pede=requestAnimationFrame(rola))};addEventListener('scroll',pedeR,{passive:true});addEventListener('resize',pedeR);rola();
+
+/* Décadas: a posição é contínua (0 a 4) e o input range guarda a década inteira */
+const dec=$('.dec'),pd=$('#pd'),reg=$('.reg'),faixa=$('#faixa'),rolo=$('.rolo span'),tri=$('.trilho'),pain=$$('.pain>div'),lis=$$('.reg li'),wd=$('#wd');
+const cores=['#984A33','#73323A','#5B2A1C','#4C4D27','#2A1214'].map(c=>{const d=document.createElement('div');d.className='cor';d.style.background=c;return d});dec.prepend(...cores);
+const D=fatiar(pd,['sardas','cachos','sorriso','maos-no-rosto','maos'].map(n=>'img/decada-'+n+'.webp'),[15,8,12,18,7,13,9,18],1);
+let pos=2,meta=2,raf=0,arr=false,mexeu=false,dez=2;
+function pinta(){const k=Math.min(3,Math.floor(pos)),f=pos-k;
+ for(let i=0;i<D.n;i++)D.por(i,k,k+1,sua(lim(f*1.6-((i*5)%8)/8*.6)));
+ cores.forEach((c,i)=>c.style.opacity=i===k?1:i===k+1?f:0);
+ rolo.style.transform='translate3d(0,'+(-pos*20)+'%,0)';tri.style.transform='translate3d('+pos*25+'%,0,0)';
+ const n=Math.round(pos);pain.forEach((p,i)=>{const d=pos-i;p.classList.toggle('at',i===n);p.style.opacity=lim(1.5-Math.abs(d)*3);p.style.transform='translate3d('+(-d*70).toFixed(1)+'px,0,0)'});
+ lis.forEach((l,i)=>l.classList.toggle('at',i===n));if(n!==dez){dez=n;texto()}}
+function anda(){const d=meta-pos;if(Math.abs(d)<.002){pos=meta;raf=0;pinta();return}pos+=d*(arr?.28:.1);pinta();raf=requestAnimationFrame(anda)}
+function para(v){meta=lim(v,0,4);if(calmo){pos=Math.round(meta);pinta()}else raf||(raf=requestAnimationFrame(anda))}
+const base='Olá, Nex! Vi o site conceito Perene e quero um site assim para o meu negócio.';
+function texto(){const dc=(dez+2)*10,pr=$('.pri input:checked').value;faixa.setAttribute('aria-valuetext',(+faixa.value+2)*10+' anos ou mais');$('#wt').textContent='Agendar: '+dc+'+, '+pr;
+ wd.href='https://wa.me/5561984505016?text='+encodeURIComponent(base+' No meu site, o pedido do cliente chegaria assim: “Olá, Perene! Estou na faixa dos '+dc+'+ e quero começar a conversa por '+pr+'. Podemos marcar uma avaliação?”')}
+let tm;const conta=()=>{clearTimeout(tm);tm=setTimeout(()=>window.NexMetrics&&NexMetrics.track('simulador_uso',{decada:(dez+2)*10+'+',prioridade:$('.pri input:checked').value}),900)};
+faixa.addEventListener('input',()=>{mexeu=true;para(+faixa.value);texto();conta()});
+$$('.pri input').forEach(i=>i.addEventListener('change',()=>{mexeu=true;texto();conta()}));
+function arrasta(el,abs){let x0,p0,id=null,moveu;
+ el.addEventListener('pointerdown',e=>{if(e.button)return;id=e.pointerId;x0=e.clientX;p0=meta;moveu=false;mexeu=true;if(e.pointerType==='mouse')e.preventDefault();el.setPointerCapture(id)});
+ el.addEventListener('pointermove',e=>{if(e.pointerId!==id)return;const dx=e.clientX-x0;if(!moveu&&Math.abs(dx)<4)return;if(!moveu){moveu=true;arr=true;dec.classList.add('arr')}
+  const r=reg.getBoundingClientRect();para(abs?(e.clientX-r.left)/r.width*4:p0-dx/el.clientWidth*2)});
+ const solta=e=>{if(e.pointerId!==id)return;id=null;arr=false;dec.classList.remove('arr');if(abs&&!moveu&&e.type==='pointerup'){const r=reg.getBoundingClientRect();meta=lim((e.clientX-r.left)/r.width*4,0,4)}
+  const n=Math.round(meta);faixa.value=n;para(n);texto();conta()};
+ el.addEventListener('pointerup',solta);el.addEventListener('pointercancel',solta)}
+arrasta(reg,true);arrasta(pd,false);pinta();texto();
+/* ao chegar na seção, o tempo corre uma vez de 20+ até 40+ */
+if(!calmo){pos=meta=0;faixa.value=0;pinta();texto();const io=new IntersectionObserver(([e])=>{if(e.isIntersecting){io.disconnect();setTimeout(()=>{if(!mexeu){faixa.value=2;para(2);texto()}},500)}},{threshold:peq.matches?.35:.6});io.observe(dec)}
+
+/* Leque de cuidados */
+const leq=$$('.leq li');function abreL(n){let l=0;leq.forEach((li,i)=>{const w=i===n?49:17;li.style.setProperty('--l',l);li.style.setProperty('--r',l+=w);li.classList.toggle('at',i===n);const b=$('button',li);b&&b.setAttribute('aria-expanded',i===n)})}
+function modoL(){leq.forEach((li,i)=>{const h=$('h3',li),t=h.textContent;if(peq.matches)h.textContent=t;else{const b=document.createElement('button');b.textContent=t;b.onfocus=()=>abreL(i);h.replaceChildren(b)}});abreL(0)}
+leq.forEach((li,i)=>{li.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&!li.classList.contains('at'))abreL(i)});li.addEventListener('click',()=>abreL(i))});modoL();peq.addEventListener('change',modoL);
+
+/* Menu e botão flutuante */
+const ab=$('.abre'),nav=$('#nav'),resto=[$('main'),$('footer'),$('.zap')];
+function menu(v,foco){ab.setAttribute('aria-expanded',v);nav.classList.toggle('ab',v);topo.classList.toggle('menu',v);nav.inert=peq.matches&&!v;resto.forEach(e=>e.inert=v);document.body.style.overflow=v?'hidden':'';if(foco)ab.focus()}
+menu(false);ab.onclick=()=>menu(ab.getAttribute('aria-expanded')!=='true');peq.addEventListener('change',()=>menu(false));
+$$('a',nav).forEach(a=>a.addEventListener('click',()=>menu(false)));addEventListener('keydown',e=>e.key==='Escape'&&nav.classList.contains('ab')&&menu(false,true));
+const vis=new Set,zap=$('.zap'),zo=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));zap.classList.toggle('off',vis.size>0)});
+[hero,dec,$('.leq'),$('.fin'),$('footer')].forEach(e=>zo.observe(e));
+})();
+</script>
+<script>window.NEX_METRICS={site:'perene-pele',gtm:'',ga4:'',metaPixel:'',links:[]};</script><script src="nex-metrics.js" data-nex-metrics defer></script>
+</body>
+</html>
